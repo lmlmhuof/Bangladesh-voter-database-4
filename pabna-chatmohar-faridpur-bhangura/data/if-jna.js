@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jna"]={"jnanendronatho":[34124,243774,612,66773],"jnadodhono":[34422],"jnanendro":[60610,179406,32172,5724,2,164,2,66659,546,62633,13574],"jnana":[70272,243878],"jnanandro":[76806],"jnaneno":[264816,120]};

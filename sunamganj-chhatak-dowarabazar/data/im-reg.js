@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:reg"]={"regomo":[70683,232038,16379]};

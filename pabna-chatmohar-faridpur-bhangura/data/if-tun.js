@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tun"]={"tuna":[107875,95359,192958,16178],"tunotu":[109337],"tunu":[122118,250006,93],"tunai":[153092]};

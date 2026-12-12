@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yuy"]={"yuyo":[130826,12]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kra"]={"kranto":[2384,29925]};

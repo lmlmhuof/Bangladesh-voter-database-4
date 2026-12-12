@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kiy"]={"kiyo":[45056,261718,52562,12618]};

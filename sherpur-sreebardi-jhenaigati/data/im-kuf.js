@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kuf"]={"kufila":[43865],"kufulo":[69389],"kufula":[146882,108966],"kufo":[152820]};

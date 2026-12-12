@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:att"]={"attoro":[68344,328147]};

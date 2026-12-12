@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dac"]={"dachirono":[346487,100661],"dachi":[473722]};

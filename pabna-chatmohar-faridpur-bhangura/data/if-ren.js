@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ren"]={"rentu":[69577,104269,59620],"renu":[154109,562],"rendronatho":[483089]};

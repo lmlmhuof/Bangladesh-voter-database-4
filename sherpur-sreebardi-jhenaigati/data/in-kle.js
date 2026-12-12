@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kle"]={"klemeno":[40300],"klemento":[47800]};

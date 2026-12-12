@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gas"]={"gasyo":[282746],"gashyo":[330087],"gashya":[448246],"gasimo":[471240],"gasya":[484029]};

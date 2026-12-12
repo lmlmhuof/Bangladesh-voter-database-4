@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ole"]={"olera":[2058],"olebala":[25499],"oleka":[43664,243845],"oleha":[94470],"oleda":[126879,9546,24804,56049],"olema":[171521,17875,48524,2,2,49],"olecha":[176967,4913,35675,83124],"olemano":[261172],"olemono":[268581],"oleshbori":[284599,9]};

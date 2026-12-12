@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aic"]={"aichano":[55429],"aichiyo":[141409,92],"aichi":[158545,33452],"aichono":[165286]};

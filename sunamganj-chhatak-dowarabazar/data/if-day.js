@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:day"]={"dayo":[21650,396988,83770,13749,2389,83,3570]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bak"]={"bakaishbori":[36829,140,148],"bakyoishbori":[36896],"bakuli":[100228],"bakofulo":[112993,13387,24372,523,2546,1289,335,454,6,92215],"bakka":[129097],"bakofuli":[152269,63154],"bakali":[196463,60336],"bakoki":[274258],"bakula":[301152]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ret"]={"retono":[73524],"retina":[164543,123126]};

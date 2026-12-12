@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sto"]={"sto":[173440,48,130810,151595]};

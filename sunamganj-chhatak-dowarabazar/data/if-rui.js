@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rui"]={"ruido":[207310,79562,13793,58,229,2,22,299,22]};

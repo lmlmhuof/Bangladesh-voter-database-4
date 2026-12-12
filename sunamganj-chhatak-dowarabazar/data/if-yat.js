@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yat"]={"yatra":[13424,188536,82930,28623,190933],"yatraboro":[104009],"yatroramo":[313533]};

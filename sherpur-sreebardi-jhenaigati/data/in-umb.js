@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:umb"]={"umbiyo":[250022,14128,24019,80,31869]};

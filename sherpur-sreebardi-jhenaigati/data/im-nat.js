@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nat"]={"natoji":[128428,19],"nati":[317898]};

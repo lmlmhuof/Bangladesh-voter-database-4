@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:egu"]={"eguno":[10586,21259]};

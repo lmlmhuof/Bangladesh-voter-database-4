@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ded"]={"dedaro":[35710,6008,6523,28210,5890,430,341885]};

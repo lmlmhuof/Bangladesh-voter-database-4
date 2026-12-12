@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:khi"]={"khijiro":[95296,113953,49145,42384,18891,36642,30291],"khiduro":[113255],"khidiro":[137225],"khiro":[205808],"khiroda":[217653,294159]};

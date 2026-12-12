@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tya"]={"tyanggoro":[174725],"tyangoro":[192889],"tyamo":[264534],"tyampo":[264780],"tyangora":[356408]};

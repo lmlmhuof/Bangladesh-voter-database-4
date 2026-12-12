@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:air"]={"airobo":[65810],"airo":[312522,3],"airucho":[327114,14,651,919,173867,20,34,123,50,43],"airicho":[327828,193347],"airujo":[328088,332,299],"airoto":[330048],"airocho":[502459]};

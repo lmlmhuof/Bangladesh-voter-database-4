@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iri"]={"iripodo":[25617],"irino":[43560,24,187,4,110332]};

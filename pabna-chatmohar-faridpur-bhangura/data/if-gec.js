@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gec"]={"gechono":[46454,433]};

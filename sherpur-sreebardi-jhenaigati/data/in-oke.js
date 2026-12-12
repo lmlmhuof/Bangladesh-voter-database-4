@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oke"]={"okeja":[174589,26543]};

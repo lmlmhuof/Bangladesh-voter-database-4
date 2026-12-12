@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:teg"]={"teghai":[298133]};

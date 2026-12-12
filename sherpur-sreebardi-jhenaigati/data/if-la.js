@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:la"]={"la":[12927,128073]};

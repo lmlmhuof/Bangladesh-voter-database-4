@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hid"]={"hidono":[3503,183866,66,9,80105,2],"hidrotiyo":[104295],"hiddaro":[131426],"hido":[162529,64578,29712],"hiducho":[252347,37,76],"hidoroto":[292818,2,2,124]};

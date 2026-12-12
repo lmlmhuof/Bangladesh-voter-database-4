@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yop"]={"yopi":[20684],"yopu":[298194]};

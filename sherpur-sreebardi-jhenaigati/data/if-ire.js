@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ire"]={"iremoddino":[2006],"iredali":[57333,2,4],"irejolo":[123103,68495,5479,40160,1372,855],"irejo":[152149,113661],"iredo":[166479,25129],"ireboddino":[174597,11104],"irepo":[174742],"ireno":[177843],"irepoddino":[185718]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rum"]={"rumano":[13361,84,87799,6098,104695,50702,72565],"rumeno":[19262,28242],"rumelo":[55135]};

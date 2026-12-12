@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipn"]={"ipnesiuso":[47247,105836],"ipna":[191593]};

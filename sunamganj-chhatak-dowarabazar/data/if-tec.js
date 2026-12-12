@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tec"]={"techoddoro":[248865,9796,761]};

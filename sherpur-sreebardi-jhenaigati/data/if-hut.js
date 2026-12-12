@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hut"]={"hutoku":[103381,12084,91482,62285,15743],"hutoko":[267693,14634]};

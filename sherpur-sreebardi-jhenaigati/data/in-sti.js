@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sti"]={"stipeno":[24114,131623],"stishono":[24160],"stibharo":[24414],"stikeno":[43849],"stibho":[44035],"stifano":[127809]};

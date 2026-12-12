@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oya"]={"oyarono":[13618],"oyantoni":[114602],"oyameli":[287868],"oyadudo":[326303],"oyahabo":[432395]};

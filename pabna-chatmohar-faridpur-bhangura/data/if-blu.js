@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:blu"]={"blu":[235171]};

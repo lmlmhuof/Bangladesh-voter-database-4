@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nuk"]={"nukulo":[6106,31674,124,71,675,39673],"nukulochondro":[38075],"nuku":[131860,38721,9,74118,209326],"nukubullaho":[132753],"nukai":[152718],"nukhu":[180248],"nukuro":[354010],"nukolo":[448296]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ime"]={"imedo":[290990,100836]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:epl"]={"eplaso":[299882,34,87,49]};

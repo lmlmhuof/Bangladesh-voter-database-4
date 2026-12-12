@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:get"]={"getarosono":[127796,874],"geta":[270319,8488]};

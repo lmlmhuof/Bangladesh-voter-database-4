@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pai"]={"pairono":[197979,4491,129971],"pai":[217265],"paiko":[217456],"pairobhi":[336113]};

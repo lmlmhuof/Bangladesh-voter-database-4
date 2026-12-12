@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bec"]={"bechu":[44516],"bechusuro":[46170]};

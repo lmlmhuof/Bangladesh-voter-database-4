@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:anc"]={"ancharuno":[66046,5972,138,56087,26628,45776,280006],"anchoma":[126397],"anchu":[135782],"anchonomala":[228531],"ancholo":[459944,4,2]};

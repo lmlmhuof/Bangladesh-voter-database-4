@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oth"]={"otholiyo":[24332,90]};

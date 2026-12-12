@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kou"]={"kousholya":[6008,496,2],"koushola":[24233,153,42,5300,13769,84502,32,517]};

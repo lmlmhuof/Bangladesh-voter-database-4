@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pag"]={"paguni":[246228],"pagoli":[257663,16480],"pagoni":[294287]};

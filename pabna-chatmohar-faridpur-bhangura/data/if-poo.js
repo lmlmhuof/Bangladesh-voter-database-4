@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:poo"]={"poodo":[24888,1149],"poora":[25090,26,2,3067,382,715,1596],"pooyo":[25120,5500]};

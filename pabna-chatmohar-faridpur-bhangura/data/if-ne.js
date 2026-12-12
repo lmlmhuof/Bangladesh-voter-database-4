@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ne"]={"ne":[314910,154565]};

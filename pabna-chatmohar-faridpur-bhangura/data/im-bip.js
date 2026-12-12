@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bip"]={"bipa":[5014],"bipra":[8147],"bipodi":[63521,364861],"biplobi":[85961,143042,65,71551],"bipi":[112777],"bipula":[117404],"bipasha":[213559,179133],"bipodo":[272889],"bipolu":[307504],"bipoti":[423850]};

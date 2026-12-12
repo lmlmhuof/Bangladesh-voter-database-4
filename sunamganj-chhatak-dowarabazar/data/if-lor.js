@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lor"]={"loriyo":[104968],"lorai":[185320],"lorono":[388415]};

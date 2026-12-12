@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:suc"]={"suchitro":[206243],"suchono":[375735,112493],"suchindro":[466634,2]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pre"]={"premonto":[9128],"premila":[16699,425,554],"preroniko":[23261],"premola":[24119,328,675,2,6,18549,4246,79939,57,151,4,424],"prejina":[24229],"presola":[25140],"predini":[25150],"premodini":[73778,39,1917],"premoda":[80530],"premala":[127929,14],"premina":[128727,37],"pretoma":[128828],"prenila":[155534]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kri"]={"krincha":[4122,161557,78239],"krimoni":[10430],"kristo":[11416,151847,2017,304],"krincho":[18316,52470,2962],"kristina":[24349,91],"kritika":[25864,266],"krisopina":[128669,38,7307],"kribiyo":[165896],"krittika":[166352,177481],"krirttika":[210959]};

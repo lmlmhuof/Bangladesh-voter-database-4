@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:epi"]={"epina":[1093,345697],"epi":[52343,264674,172002],"epiyo":[281800,27490],"epiko":[305525],"epinara":[330854]};

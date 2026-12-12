@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nop"]={"nopu":[192765,69],"nopramaniko":[218793,115297]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fom"]={"fomila":[181666,11],"fomi":[217771,305562]};

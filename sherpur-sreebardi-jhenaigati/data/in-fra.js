@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fra"]={"fransiso":[40757,3041,4658],"franochiso":[47925]};

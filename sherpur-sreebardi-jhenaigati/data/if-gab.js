@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gab"]={"gabiyo":[23809,137,326],"gabrifano":[24213],"gabhiyo":[24263,185],"gabi":[24293],"gabu":[43487,22,26]};

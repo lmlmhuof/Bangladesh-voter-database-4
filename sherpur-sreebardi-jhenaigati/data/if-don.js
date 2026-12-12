@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:don"]={"dondo":[15877,2],"doneshoro":[18085],"donto":[24037],"donai":[62433,192045],"dono":[66592,45885,56912,13572,4561,3008,15022,17338,24313],"donoringo":[128369],"donosingo":[128454],"dondichorono":[164077,2],"donda":[215346,12],"dongochero":[216214],"donomamuno":[278833]};

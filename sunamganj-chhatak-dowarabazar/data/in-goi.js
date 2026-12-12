@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:goi"]={"goicho":[281114,8170,90893,61721,75054,1630]};

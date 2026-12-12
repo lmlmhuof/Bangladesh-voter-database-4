@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tem"]={"temucho":[128144,77592,18344,70947,40586,64962,110369],"temojido":[320757],"temujo":[329785]};

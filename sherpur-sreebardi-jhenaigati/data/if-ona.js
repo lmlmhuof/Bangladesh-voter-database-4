@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ona"]={"onatho":[24734,719,65545,37453,16735,18283,2414,16505],"onadi":[25879,208,10047,154149],"onaposhono":[43930],"onarshono":[44212],"onayo":[82473],"onadimiyo":[189421],"onaddino":[190126],"ona":[277853]};

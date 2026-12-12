@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yer"]={"yerumo":[16799,555,658]};

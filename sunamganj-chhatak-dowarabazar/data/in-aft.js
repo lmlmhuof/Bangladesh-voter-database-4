@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aft"]={"aftabo":[121119,159848,39187],"aftabuno":[192491],"aftabano":[196001]};

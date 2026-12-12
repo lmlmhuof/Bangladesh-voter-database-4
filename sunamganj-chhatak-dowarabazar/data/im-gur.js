@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gur"]={"gurusta":[33404],"guro":[52631],"gura":[72047,187086,98216],"gurojoti":[97302],"gurobanu":[173003],"gurai":[287792],"gurubanu":[291998],"gurojano":[321263,141211],"guru":[322002],"gurecha":[461770],"gurochera":[469092,6],"gureja":[486105],"gurocherago":[511047]};

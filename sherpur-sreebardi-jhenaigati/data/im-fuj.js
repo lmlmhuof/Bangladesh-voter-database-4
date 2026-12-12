@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fuj"]={"fujila":[14606,113632,60389],"fujimoni":[25346],"fujaro":[43004],"fuji":[97189],"fujango":[128489,35,2,4,2,24],"fujolima":[163664],"fujilatuno":[180299],"fujirono":[188518],"fujoluro":[191347],"fujera":[213940],"fujitono":[220034]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lin"]={"lina":[17202,35712,12450,95785,68829,15871,47698],"linuso":[43483],"linu":[43959],"linda":[50810],"lingokono":[128438,14797,22024,711],"lindarosono":[153053],"linja":[202017]};

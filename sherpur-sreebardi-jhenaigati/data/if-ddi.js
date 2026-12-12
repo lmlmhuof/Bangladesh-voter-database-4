@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ddi"]={"ddino":[276902,34723]};

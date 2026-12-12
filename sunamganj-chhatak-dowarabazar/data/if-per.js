@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:per"]={"perosho":[280345],"pera":[393333,346,101,233,44300,310,288,7630],"peramiyo":[438030],"perai":[462182]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bun"]={"bunilo":[29071],"bunode":[166402],"buntu":[251750]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:afu"]={"afujolo":[103553,22884,515,1375,6,5341,55612,141348],"afujokolo":[128145],"afu":[231390]};

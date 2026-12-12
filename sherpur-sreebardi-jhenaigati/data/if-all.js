@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:all"]={"allamo":[70876,50006,51191,98,2,2,2],"alli":[148676],"allucho":[153809],"allomo":[171517],"allano":[172363],"allalo":[307769],"allyaho":[339793]};

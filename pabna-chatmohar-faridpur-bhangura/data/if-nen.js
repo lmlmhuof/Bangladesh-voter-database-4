@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nen"]={"nentu":[38,90,42940,442,91],"neni":[326280]};

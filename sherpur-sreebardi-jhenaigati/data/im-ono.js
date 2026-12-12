@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ono"]={"onoju":[7381,80483,167818],"onojati":[16325],"onotina":[17218],"onopi":[17390],"onotino":[24472],"onojumoni":[38815],"onomoni":[43476,2],"ononto":[61762,868],"onofa":[106987],"onodi":[161931,85830],"onota":[166418],"ononecha":[185455],"onoyo":[201812],"ono":[240451]};

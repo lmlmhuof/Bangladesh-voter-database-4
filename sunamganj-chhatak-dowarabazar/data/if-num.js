@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:num"]={"numano":[26022,190,88883,12267,103,276,136,79904]};

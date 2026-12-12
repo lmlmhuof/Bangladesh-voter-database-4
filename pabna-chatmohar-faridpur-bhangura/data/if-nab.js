@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nab"]={"nabiro":[70438,58700],"nabi":[225477,6900],"nabayo":[253004],"nababo":[437840,39231],"nabo":[483500]};

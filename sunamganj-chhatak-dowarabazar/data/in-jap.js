@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jap"]={"japano":[146132,34500,103356],"japorino":[199019,279251],"japa":[245752],"japena":[480484],"japuyo":[522487]};

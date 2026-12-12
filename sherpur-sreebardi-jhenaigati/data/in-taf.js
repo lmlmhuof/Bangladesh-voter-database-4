@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:taf"]={"tafosiyo":[1083],"tafusi":[78712],"tafosi":[104941],"tafonino":[114787],"tafikuro":[122233],"tafanonumo":[179264],"tafina":[183693]};

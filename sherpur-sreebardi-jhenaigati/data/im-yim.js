@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yim"]={"yimono":[87108,84]};

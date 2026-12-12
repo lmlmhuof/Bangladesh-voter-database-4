@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:til"]={"tilottoma":[19153,9378],"tilotoma":[24719],"tilo":[31245],"tiloko":[69820,191552,33262,35571],"tilikojano":[128657],"tiliyo":[130954],"tile":[133284],"tileshbori":[157789],"tileja":[181443],"tilemono":[204796],"tilomono":[300226]};

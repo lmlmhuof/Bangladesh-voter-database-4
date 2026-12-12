@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dbi"]={"dbipodoyo":[18830],"dbijo":[19868],"dbinendro":[24018,11],"dbineshbo":[24899],"dbijoto":[26159],"dbipo":[36016,45247],"dbijyo":[38812],"dbino":[45730,31421,1874,10,761,48385,19170,107994,7585],"dbigendro":[107539],"dbinesho":[155530],"dbijendro":[280173]};

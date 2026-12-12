@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ler"]={"lerisho":[127835,8,2,50],"leriso":[128480]};

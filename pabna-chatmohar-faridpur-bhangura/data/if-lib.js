@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lib"]={"libarono":[171848,59]};

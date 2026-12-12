@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipn"]={"ipnashiuso":[115705],"ipnasiuso":[217551,162,224,21506,90,28],"ipna":[237730],"ipnosiuso":[237943,49],"ipnashiusho":[237965],"ipnaso":[387707]};

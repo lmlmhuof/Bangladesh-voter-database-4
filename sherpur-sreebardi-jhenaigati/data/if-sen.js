@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sen"]={"seno":[6213,1842,16678,4365,77227,190,643,387,1213,20201,213914],"senemo":[24247],"sento":[44013,9031],"sengojano":[128507,16,2,61,9,8,3,1,12,6],"sengojalo":[128563],"senajouddino":[141377],"senedro":[154409],"senendro":[155936],"sentu":[275393]};

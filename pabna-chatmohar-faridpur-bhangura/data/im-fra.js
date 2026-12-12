@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fra"]={"franchela":[117097,235,62],"franosisokeyo":[215708],"fransiliyo":[239823]};

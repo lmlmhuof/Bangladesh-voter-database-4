@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ajj"]={"ajjemo":[5735,8972,1518,1116,270785,60,12674,165867],"ajjimo":[66325,21198],"ajjino":[330187],"ajjolo":[405563]};

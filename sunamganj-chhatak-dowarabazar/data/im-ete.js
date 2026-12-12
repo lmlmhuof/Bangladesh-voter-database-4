@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ete"]={"etera":[362904,97089],"etennecha":[398258],"etero":[438155,364]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nih"]={"niharo":[24370,49560,22102,31761,641,27544,4965,4799,47212,67270],"nihano":[43369],"niharika":[43676],"nihalo":[91397],"nihara":[121000],"nihado":[151672,7370,20523,92704],"nihoskriti":[182470],"nihamoni":[207554]};

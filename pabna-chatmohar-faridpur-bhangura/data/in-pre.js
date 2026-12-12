@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pre"]={"premo":[228,78272,31093,168321,65373,63751],"prema":[8952,232569,53920,104178,51129],"premoli":[38762],"prerona":[39733,344847],"pregori":[137291],"premi":[137331],"premanondo":[252570],"prenono":[259412],"preyo":[264506],"premotosho":[343087],"premola":[382118],"premarani":[382224]};

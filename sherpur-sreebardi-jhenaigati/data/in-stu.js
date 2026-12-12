@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:stu"]={"stungotono":[25896],"studiyo":[41374],"stura":[48539],"stunosono":[127861],"stumoshono":[128486],"studio":[128818],"stunto":[159580]};

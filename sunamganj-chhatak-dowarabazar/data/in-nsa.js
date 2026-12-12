@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nsa"]={"nsaima":[9648],"nsari":[10162,9415,132892,10629,253696,59262,7],"nsariyo":[43204],"nsasimo":[78361],"nsarima":[166113]};

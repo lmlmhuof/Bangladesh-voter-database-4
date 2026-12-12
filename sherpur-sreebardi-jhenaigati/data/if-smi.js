@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:smi"]={"smilosono":[128542,45]};

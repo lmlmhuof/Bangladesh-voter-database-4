@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yom"]={"yomindro":[19863],"yomoho":[22608],"yomuna":[24786,68670,15437,2,51,150,976,2,32641],"yomoshero":[185449]};

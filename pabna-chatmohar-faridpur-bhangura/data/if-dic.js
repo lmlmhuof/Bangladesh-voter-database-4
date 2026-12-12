@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dic"]={"dichu":[38359,159538],"dichero":[97388],"dicharo":[143285,2329,50746,605,9476,193054],"dicha":[243350,15446]};

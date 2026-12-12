@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:udb"]={"udbyadini":[151093,354044]};

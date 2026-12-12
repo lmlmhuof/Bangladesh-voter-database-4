@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pir"]={"piru":[11613,153579,9415,62850,15607,73772],"pirendro":[16311],"pirishono":[17106],"pirisono":[17436],"pirujo":[38256],"piresho":[43505,142,322,17,64,105],"pirisho":[43514,12,341,97,55,192,83,35],"piro":[124987,84963,116979],"pirito":[128420,30],"piromono":[169969],"piromamuno":[225700],"pirumamudo":[250684]};

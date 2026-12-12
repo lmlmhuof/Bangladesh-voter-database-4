@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:onu"]={"onukulo":[19695,4545,42,53,11682,91920,2,34684,1087],"onuramo":[29064],"onulla":[38084],"onupo":[125040],"onucho":[233730],"onu":[256720]};

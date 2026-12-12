@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bes"]={"beshuka":[63],"beshoka":[67,264534,43585,154077],"besoka":[87290,302163,17576]};

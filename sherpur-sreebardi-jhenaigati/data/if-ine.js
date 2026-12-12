@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ine"]={"ine":[96318],"inejo":[102098],"inendro":[128384,238,167],"inetulla":[140462],"inecho":[331041]};

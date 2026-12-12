@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:imo"]={"imono":[9417,3186,217146,4,2,4,24,12041,58599,2,26105],"imosomoni":[26293],"imoni":[40735,24],"imobile":[151896,2],"imoroja":[180156],"imotara":[216913],"imorana":[217448]};

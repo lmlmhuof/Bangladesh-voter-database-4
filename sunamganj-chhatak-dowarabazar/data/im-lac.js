@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lac"]={"lachchi":[122268],"lachiyo":[122347,4,17,400510,870]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:got"]={"gotishboro":[19731],"gotro":[25522],"goti":[43691,6897],"goto":[110278,145572,222],"gotrami":[164833],"gotu":[221371,16861],"gota":[267205,20763]};

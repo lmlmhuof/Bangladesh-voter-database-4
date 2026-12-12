@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gai"]={"gaini":[198032,134,451,105375,115,30],"gaija":[436963]};

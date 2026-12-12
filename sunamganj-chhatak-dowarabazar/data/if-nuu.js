@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nuu"]={"nuulla":[467671,63,12]};

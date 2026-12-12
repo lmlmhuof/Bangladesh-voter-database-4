@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:shb"]={"shbori":[9555,6481,2523,105,2,1196,4674,226,379,123,2,874,14,52,12,6,8775,2752,13,33,128578,33404,9744],"shborosboti":[16152],"shboroboti":[16159],"shbobi":[18553],"shborojoni":[24911],"shborobali":[31472,616,1273],"shbeto":[69751,41010,34378],"shbetorani":[109061],"shbodo":[305280]};

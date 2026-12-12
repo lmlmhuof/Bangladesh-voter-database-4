@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pos"]={"posendro":[13427],"poshiro":[168267,106911,115,90],"poshoro":[388684,3277,40566]};

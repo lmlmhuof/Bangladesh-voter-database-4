@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:men"]={"mennika":[30650,99929],"menneka":[60845],"menoneka":[68641],"mendi":[91059,350613],"menodika":[189202,8167],"menayo":[222849],"mentu":[226810],"mentai":[243983],"menotu":[322018],"menoyo":[379385]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fig"]={"figiro":[78445,204486,7243,3472]};

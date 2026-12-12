@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:duc"]={"ducho":[264060,32192,84,24283,94646]};

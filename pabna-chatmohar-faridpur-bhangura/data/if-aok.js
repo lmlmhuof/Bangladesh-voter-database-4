@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aok"]={"aokado":[71443,53],"aokato":[74999,118,29762,60073,52789,214577],"aokatullaho":[179913,21548],"aoka":[184511],"aokatulla":[253656]};

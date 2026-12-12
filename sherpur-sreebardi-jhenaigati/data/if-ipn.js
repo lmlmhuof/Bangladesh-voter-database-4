@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipn"]={"ipnesiuso":[48673]};

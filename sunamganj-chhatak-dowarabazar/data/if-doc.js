@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:doc"]={"dochomamono":[72087],"dochimo":[98554,2,2,225,153231,14088,7609,86653],"dochoi":[130618,70,142,4819],"dochiuro":[323753,393,162,68,7],"dochi":[354976]};

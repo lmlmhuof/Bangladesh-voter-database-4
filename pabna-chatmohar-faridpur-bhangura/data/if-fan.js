@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fan"]={"fansiso":[215752,361,19867,3450,20],"fanafillaho":[323409]};

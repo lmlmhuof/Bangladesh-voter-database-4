@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sin"]={"singo":[20428,166,3452,206,103678,460],"singomarako":[20584],"sindu":[24712,4394,98887],"sindhu":[38697,2],"singoho":[62861,45831],"sino":[99638,28931,40948,48335,18405,2662,5541],"singosano":[128487],"singosango":[128618],"singothongo":[155720]};

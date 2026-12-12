@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:doc"]={"dochira":[472495,4,743,169,489]};

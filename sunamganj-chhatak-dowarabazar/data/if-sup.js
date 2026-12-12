@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sup"]={"supulo":[111616],"supano":[243626],"supiyo":[357915],"suprobhato":[480176]};

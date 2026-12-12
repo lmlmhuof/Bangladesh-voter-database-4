@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ann"]={"annoro":[334575],"annaro":[412285],"annaso":[484819]};

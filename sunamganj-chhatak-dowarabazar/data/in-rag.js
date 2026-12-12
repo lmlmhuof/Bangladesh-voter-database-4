@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rag"]={"ragendro":[8198],"ragibo":[21662,10698,69495,48220,98911,11139,66777,33767,1458],"ragano":[391644]};

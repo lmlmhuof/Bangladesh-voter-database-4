@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ole"]={"olejo":[24526],"oleno":[25657],"oleda":[136129,12775],"olema":[166689,3074,1475,66711]};

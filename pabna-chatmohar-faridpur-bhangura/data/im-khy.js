@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:khy"]={"khyampo":[54534],"khyanto":[66269,155687,25871,5536,55947,36846,2279,25981,82909],"khyantojano":[309314,10]};

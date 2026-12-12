@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lat"]={"latunnaharo":[8281],"latujano":[253982,989,24,72,4,6],"latuno":[306153],"latomono":[382636]};

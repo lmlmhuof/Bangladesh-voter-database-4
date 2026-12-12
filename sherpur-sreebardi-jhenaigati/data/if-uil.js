@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uil"]={"uilingotono":[24023,32,131450,429],"uiliyo":[24103,19951,12,80,109672]};

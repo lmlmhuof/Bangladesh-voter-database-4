@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:koe"]={"koelobajo":[480970]};

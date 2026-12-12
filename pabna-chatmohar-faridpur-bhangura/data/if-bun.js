@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bun"]={"bunna":[8131,298614],"buna":[113935,17424,180605,83,309],"buni":[122877],"bunai":[123923,3688,183738,1135],"bunojulalo":[312051],"bundabono":[346397]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nim"]={"nimai":[16161,7993,1706,9729,2009,24149,48423,53554,37049],"nimasho":[23462],"nimoni":[25197],"nimoli":[25222],"nimoti":[37730],"nima":[50966],"nimono":[53172],"nimako":[94525],"nimu":[177184,149295],"nimofuli":[194072,52763],"nimofulo":[213358],"nimutullaho":[288352],"nimuruddino":[313982]};
