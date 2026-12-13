@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kiu"]={"kiu":[90,726,345763,2769,157,2,111898],"kiuchingo":[50409]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gin"]={"ginni":[200201,38]};

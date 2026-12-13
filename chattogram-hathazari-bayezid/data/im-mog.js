@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mog"]={"mogura":[10611],"mogolelo":[91391],"mogodana":[129977],"mogobulunnecha":[200046],"mogomayo":[225338],"mogosulo":[225558],"moghoda":[241015],"mogoli":[348867],"moghochuda":[443643],"mogolennecha":[486171]};

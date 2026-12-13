@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oro"]={"orofe":[1970,222599],"orochona":[26020,84325],"orope":[71882],"orobula":[150387],"oropulero":[192147],"oroja":[276005],"oro":[310172],"oromocha":[323928],"orosha":[368817],"orojuma":[424696]};

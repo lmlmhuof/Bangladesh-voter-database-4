@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:laj"]={"lajina":[2656],"lajeko":[25395],"lajuko":[127445,196578],"lajimo":[254909],"laju":[380322]};

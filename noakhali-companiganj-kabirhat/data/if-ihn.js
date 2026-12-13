@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ihn"]={"ihnomiyo":[105949],"ihno":[205337,21926,270,37158,2959,664,3032]};

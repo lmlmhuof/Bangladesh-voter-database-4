@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fal"]={"faluyo":[25466],"falano":[32410],"falu":[32782,610,5094,191,2128,214903],"falumiyo":[33383],"falguno":[337905,6]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:luc"]={"luchuma":[17706],"luchi":[83423,116030,522,7,146683],"luchura":[200977,252],"luchudo":[261023],"luchoma":[296283,61]};

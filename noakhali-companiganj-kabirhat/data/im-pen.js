@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pen"]={"pensi":[15920,7478,48232,353683,206],"penosi":[110767,314050,2,157]};

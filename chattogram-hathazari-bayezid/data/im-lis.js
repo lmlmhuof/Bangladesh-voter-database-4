@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lis"]={"lisopi":[359396,300]};

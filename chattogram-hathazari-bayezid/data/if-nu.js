@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nu"]={"nu":[129408,188839,168216]};

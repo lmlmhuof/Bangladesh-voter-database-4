@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ist"]={"istekaro":[2185],"istihado":[15149],"ista":[48026],"istiyo":[71886,213247,70594,37271,4930],"isthekhano":[132226],"istekhabo":[189544],"isti":[238187],"istu":[324868],"istekapo":[429255]};

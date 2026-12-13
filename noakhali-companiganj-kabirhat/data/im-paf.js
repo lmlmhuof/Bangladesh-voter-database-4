@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:paf"]={"pafiyo":[275735,123507]};

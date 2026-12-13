@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rat"]={"ratulo":[12770],"rati":[24909],"ratri":[67371],"ratunero":[249843],"ratiyo":[255718],"ratula":[269314],"rato":[340604],"ratero":[468893]};

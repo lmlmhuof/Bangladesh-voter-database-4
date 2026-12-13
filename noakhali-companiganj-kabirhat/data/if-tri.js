@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tri"]={"tribhonggo":[271492,5755,192,624,1485,1062,3974],"tribhonggono":[278369],"tringgo":[278380],"tribhojo":[280622]};

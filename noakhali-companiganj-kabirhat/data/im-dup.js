@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dup"]={"dupiyo":[32600,399509,31127],"dupali":[192974],"duporo":[257185]};

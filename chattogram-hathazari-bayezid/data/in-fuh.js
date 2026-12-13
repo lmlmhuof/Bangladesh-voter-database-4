@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fuh"]={"fuhado":[23009,122705]};

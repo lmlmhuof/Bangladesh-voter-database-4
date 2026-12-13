@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ini"]={"inicho":[158991,2198],"ini":[159837,39696,20]};

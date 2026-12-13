@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dej"]={"deji":[200624,40030]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tib"]={"tiborijo":[55492,386],"tiboriji":[118607,19518,118,2557]};

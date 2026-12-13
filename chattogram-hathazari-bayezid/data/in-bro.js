@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bro"]={"bronchono":[48895,3734],"brojo":[153951,956,91264],"broto":[167270,57964,67132,84100,920,141,84409,17893,11242],"brojoshyamo":[178845],"brojendro":[182654,292643],"bronchochari":[371301,46,273,4652,54128],"brokshochari":[376270],"brokshachari":[489244]};

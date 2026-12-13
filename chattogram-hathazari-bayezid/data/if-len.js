@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:len"]={"lendomuni":[50942],"lenthu":[86801],"lendu":[296881]};

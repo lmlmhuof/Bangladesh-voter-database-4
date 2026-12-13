@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ket"]={"keta":[2976],"ketabo":[32654,4569,303672,131238],"ketu":[40768,456896],"ketono":[47697,338925],"ketora":[64119]};

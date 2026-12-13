@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bri"]={"brincho":[423],"brindo":[3565,446656],"briksholota":[32671],"brindobala":[121953],"brijno":[147048],"brihospoti":[155849],"brindabala":[178650],"brinda":[178654,144445,56725,263,109491],"bristi":[266738]};

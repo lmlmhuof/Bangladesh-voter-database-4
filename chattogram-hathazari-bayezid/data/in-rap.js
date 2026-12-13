@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rap"]={"rapicho":[106392],"rapoti":[112084],"rapi":[205112,95815],"rapli":[391654],"rapiyo":[463360],"rapochi":[463878],"rapulo":[486055]};

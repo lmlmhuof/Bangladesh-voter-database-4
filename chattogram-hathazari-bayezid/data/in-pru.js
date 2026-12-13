@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pru"]={"pru":[10190,463212,246,8,15]};

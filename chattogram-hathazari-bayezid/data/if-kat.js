@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kat"]={"katiko":[27196,230856],"katobo":[31658],"kateno":[167117],"katuno":[179108,288125],"katha":[217897],"katatulo":[242109],"katepo":[243018],"katefo":[243055],"katebo":[243625]};

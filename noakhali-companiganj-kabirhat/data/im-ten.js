@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ten"]={"tenjurero":[32913],"tennecha":[41207],"tenojubero":[64021,3482,7329,22893,74480,138038,4,171752],"tenojurero":[69070],"tenjobero":[132937],"teno":[192759],"tenobhrobero":[236074],"tenojubiro":[259415],"tenojobero":[266566],"tenojura":[398902],"tenjubero":[471126],"tenero":[490021,85]};

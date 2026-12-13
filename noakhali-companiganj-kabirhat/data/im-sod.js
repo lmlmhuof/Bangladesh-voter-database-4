@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sod"]={"sodoro":[54307],"sodiyo":[135434],"sodi":[143570],"sodhota":[176618],"sodamoni":[274073],"sodhoni":[280271],"sodhamoni":[305500],"soda":[419658]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dem"]={"dembudhoro":[256419,4578,11706,1364,4097,325,52,158,530,1081,3776,774,273,432,4861,354,269,9901,1890],"dembudoro":[260646],"dembhudhoro":[274085],"dembudhuro":[280813,3805],"demudhoro":[290501],"dembodhoro":[302418]};

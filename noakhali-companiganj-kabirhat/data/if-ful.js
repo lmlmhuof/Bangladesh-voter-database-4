@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ful"]={"fulo":[2647,9414,51341],"fulino":[8374,176787],"fuleshboro":[116047,148],"fullo":[208372],"fulya":[427387],"fulobanu":[441497]};

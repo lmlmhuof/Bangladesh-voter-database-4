@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mbi"]={"mbiyo":[476460]};

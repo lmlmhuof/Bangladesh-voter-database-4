@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hai"]={"hai":[21066,235490],"hairunnesa":[34861],"hainojubi":[163582],"haijunero":[274649],"hainojobiro":[275214],"haijubero":[305936],"hailo":[432563]};

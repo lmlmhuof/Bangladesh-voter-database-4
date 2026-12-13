@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lai"]={"lai":[12654],"laitendro":[32595],"laicho":[78335]};

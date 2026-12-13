@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mul"]={"mulo":[9581,39284,116459,147709],"muloche":[20852],"mulero":[144388],"mulloko":[397450]};

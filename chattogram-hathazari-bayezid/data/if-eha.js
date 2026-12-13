@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eha"]={"ehachanulo":[32104,49879,354765,20503],"ehajoro":[73958],"ehajaro":[170935,293396],"ehachanuro":[172269,1391],"ehasanulo":[456500]};

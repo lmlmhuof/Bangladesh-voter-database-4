@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pul"]={"puloboru":[4945],"pulo":[10448,12478,10777,12818,172348],"puloko":[29617,471279],"pulota":[78770],"pulisha":[159893],"puloma":[224783,525,3822],"pulishero":[240266],"pulu":[387289],"pulochuna":[421674],"pula":[429344],"pulobera":[445575],"pulishiro":[466465],"puli":[473083],"pulobala":[488244]};

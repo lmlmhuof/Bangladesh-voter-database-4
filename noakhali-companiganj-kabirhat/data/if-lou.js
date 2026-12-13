@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lou"]={"loukiyo":[227020,60879]};

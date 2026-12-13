@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yoi"]={"yoituno":[29989],"yoitonero":[103948,132006,15373,128485,21017],"yoitunero":[135843,196499,3612,853,63859,9671],"yoifuli":[208757],"yoiitunero":[323045]};

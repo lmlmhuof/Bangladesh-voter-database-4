@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:usm"]={"usmi":[169759,123659]};

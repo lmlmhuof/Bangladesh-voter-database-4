@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:odb"]={"odbiti":[379936],"odbendu":[405263],"odbita":[441402]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aki"]={"akiro":[21705],"akibulo":[42750],"akimuddono":[54034],"akibo":[56561],"akijo":[62845],"akilo":[84623,96156,4,678,71546],"akiburo":[109726],"akimo":[242023,95126],"akinchono":[379823]};

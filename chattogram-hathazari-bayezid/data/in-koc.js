@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:koc"]={"kochi":[1589,31382,216100,251093],"kochiro":[61704,265475],"kochonti":[91042],"kochidatuno":[114670],"kochimo":[169336],"kochida":[239628],"kochirunonecha":[326119],"kochira":[482723]};

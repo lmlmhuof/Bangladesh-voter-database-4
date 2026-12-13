@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kap"]={"kapeyo":[68686],"kapiyo":[295019]};

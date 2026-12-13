@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ane"]={"anecha":[3331,34305],"aneja":[31087],"aneyo":[33207,91415,50190,42780,216558,49107]};

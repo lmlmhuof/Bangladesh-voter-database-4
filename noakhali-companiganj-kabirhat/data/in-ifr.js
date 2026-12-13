@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ifr"]={"ifratara":[32616]};

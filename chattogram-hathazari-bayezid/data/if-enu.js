@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:enu"]={"enu":[10662,579,6,12622,12913,286606],"enumiyo":[37854]};

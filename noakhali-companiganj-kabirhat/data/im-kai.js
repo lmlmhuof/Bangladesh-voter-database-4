@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kai"]={"kaiyumo":[30138],"kaima":[75789,91105,232,36213,149879],"kaicharo":[106843],"kaiyo":[166744,70442,103228,2,86,10,11135,2738,21],"kainojubiro":[208249],"kaijubero":[305952],"kaichara":[325083],"kaimi":[351866],"kainjobi":[364999],"kairero":[396807]};

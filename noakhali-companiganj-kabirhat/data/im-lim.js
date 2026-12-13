@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lim"]={"lima":[77882,80567],"limu":[371832]};

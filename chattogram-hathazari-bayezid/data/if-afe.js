@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:afe"]={"afejo":[21127,8074,414254,9496],"afelo":[28542],"afejono":[29232],"afejuro":[258855,109810],"afejulla":[458043]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fol"]={"foloti":[582],"folo":[953,5211,22997,10531,19756,16029,186333,238138,934,265],"foliba":[3765],"folosapa":[23469],"folobanuro":[28995],"folunonecha":[38438],"folero":[61816,22687,73515,183687],"foloyo":[75054],"foleha":[81344],"folojano":[94291],"folecha":[221097],"folema":[261861],"folojada":[352866],"folochoba":[418030]};
