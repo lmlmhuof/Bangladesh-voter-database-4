@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fij"]={"fija":[23478,1420,84412,18429,3,35,1,125908],"fijun":[74259],"fijaba":[108877],"fijulah":[177796],"fiju":[264816]};

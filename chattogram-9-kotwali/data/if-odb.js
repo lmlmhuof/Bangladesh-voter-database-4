@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:odb"]={"odbenduru":[31149],"odbot":[71555,66073]};

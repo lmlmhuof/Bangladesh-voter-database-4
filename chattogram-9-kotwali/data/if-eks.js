@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eks"]={"eks":[97938,93546,5543],"eksejebiya":[141816]};

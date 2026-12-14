@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uth"]={"uthala":[293981,14835]};

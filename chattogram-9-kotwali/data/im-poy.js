@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:poy"]={"poyorunesa":[1544],"poyara":[12765,98196,258648],"poyorun":[26153],"poyar":[170669],"poyom":[197165],"poyama":[360409],"poyesunesa":[377286],"poya":[385927]};

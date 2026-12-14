@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:upa"]={"upanond":[62320,121030,13170,6402,7532,76303,2717],"upali":[77341,1181],"upandr":[146253,142556],"upadhjoks":[283024]};

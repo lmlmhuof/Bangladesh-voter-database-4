@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nef"]={"nefaj":[115401,131365]};

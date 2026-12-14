@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:die"]={"diem":[14016],"diemsamosul":[56127],"dielsodhuri":[76564],"diel":[144157,12904],"dien":[144244],"dieis":[249113]};

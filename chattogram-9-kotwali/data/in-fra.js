@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fra"]={"fransi":[10706],"fransis":[19449,124308,12433,15529,2640,7895,920,8343,9,328,604,6002,6903,2975,74,341,2020,42640],"frahim":[21825],"fransesoka":[59493],"franosis":[101645],"fransiska":[196297],"frangk":[207722],"frangkolin":[208156,262],"fransisoka":[215296]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gin"]={"ginendr":[101870],"gin":[283378,47462]};

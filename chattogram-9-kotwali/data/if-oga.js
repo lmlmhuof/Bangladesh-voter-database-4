@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oga"]={"ogastin":[3684],"ogat":[133173]};

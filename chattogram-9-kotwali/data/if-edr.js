@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edr"]={"edriyen":[156693,23996,39],"edrak":[250931,46291]};

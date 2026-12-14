@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:reg"]={"regomot":[27718]};

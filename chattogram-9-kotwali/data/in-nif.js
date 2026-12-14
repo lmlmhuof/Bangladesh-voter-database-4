@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nif"]={"nifat":[51999],"nifahu":[63765],"nif":[172973],"nifosat":[176462],"nifa":[408905]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:edr"]={"edriyen":[130252,25630]};

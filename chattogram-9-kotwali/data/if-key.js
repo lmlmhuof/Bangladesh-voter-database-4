@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:key"]={"keyamot":[24930,101494,7127,226037,12848,20322],"keyaj":[44009],"keyasing":[124361],"keyamudin":[197581],"keyamod":[394269]};

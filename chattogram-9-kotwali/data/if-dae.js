@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dae"]={"daem":[106814,139516]};

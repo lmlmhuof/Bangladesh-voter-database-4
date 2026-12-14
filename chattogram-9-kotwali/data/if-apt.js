@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:apt"]={"aptab":[252806,71646,47521]};

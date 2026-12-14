@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dim"]={"dimola":[158051],"dimpel":[192648,3608]};

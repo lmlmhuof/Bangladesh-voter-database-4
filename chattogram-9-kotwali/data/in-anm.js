@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:anm"]={"anm":[31512,6940,43080,169,63632,101276,50],"anmnurul":[177610]};

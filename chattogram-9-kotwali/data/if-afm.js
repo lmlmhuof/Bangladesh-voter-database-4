@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:afm"]={"afminul":[38828],"afm":[176430,27567,603,47345,146397]};

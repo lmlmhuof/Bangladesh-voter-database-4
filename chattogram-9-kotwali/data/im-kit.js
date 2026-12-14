@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kit"]={"kitabojon":[15635],"kituruniya":[114396],"kitabun":[120675],"kiturojan":[274869],"kitab":[303051,49915,12857,25841],"kitabojan":[350993,55290],"kituri":[363526],"kitor":[395495],"kitoron":[396319]};

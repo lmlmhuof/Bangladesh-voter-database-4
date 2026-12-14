@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alm"]={"almamun":[2109,78786,43025,1077,14175,11550,14266,118316],"alm":[58753],"almubin":[70997],"almunotakim":[117095],"almasuk":[127112],"almukosid":[231583],"almusabir":[262149],"almomen":[303119]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nuh"]={"nuhas":[47400,2359]};

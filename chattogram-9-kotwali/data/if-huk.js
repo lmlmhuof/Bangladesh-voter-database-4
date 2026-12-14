@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:huk"]={"hukum":[22976,267923,79431]};

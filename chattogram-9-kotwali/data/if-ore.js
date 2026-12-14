@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ore"]={"orekendu":[102981],"orendr":[177817]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kif"]={"kifayet":[25480,303551],"kifayat":[38570,142145,79130],"kifa":[299839]};

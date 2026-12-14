@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fur"]={"furosid":[44657],"furon":[76369,312845],"furik":[201958],"furok":[254617,100033]};

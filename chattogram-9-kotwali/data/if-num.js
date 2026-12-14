@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:num"]={"numojodi":[304786],"numomot":[307038],"num":[360584]};

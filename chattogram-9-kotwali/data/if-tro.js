@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tro"]={"trolokj":[65941,39427],"troloks":[110781]};

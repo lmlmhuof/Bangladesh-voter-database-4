@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fij"]={"fija":[4024,122032,7664,12637,106004,263],"fijiya":[49308],"fijah":[126083]};

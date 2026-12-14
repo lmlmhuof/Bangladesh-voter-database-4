@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kse"]={"ksema":[74706],"ksetromohon":[144638],"ksemoraj":[159180],"ksetr":[170846,174448]};

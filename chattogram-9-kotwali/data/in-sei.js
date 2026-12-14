@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sei"]={"seimbarlein":[101281],"sein":[144773,90,27423,10024,8833,396,1382,15888],"seintoli":[183415]};

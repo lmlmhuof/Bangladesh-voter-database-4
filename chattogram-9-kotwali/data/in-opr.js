@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:opr"]={"opromey":[28822],"oprotim":[101560],"oprim":[130727],"opri":[310322]};

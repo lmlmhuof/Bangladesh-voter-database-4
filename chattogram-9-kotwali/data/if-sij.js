@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sij"]={"sijil":[77221],"sijir":[83475],"sijarul":[266332],"sijol":[283597],"sijodi":[321369],"sijon":[402498,6695]};

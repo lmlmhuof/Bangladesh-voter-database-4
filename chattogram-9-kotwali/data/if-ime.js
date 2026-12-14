@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ime"]={"imem":[2396,43755,5212,37630,6290,31504,34,36727,1,2500,150,116892],"imemkamal":[46574],"imemodi":[88994],"imemostofa":[133590],"imemobad":[183486],"imesem":[191255,3414]};

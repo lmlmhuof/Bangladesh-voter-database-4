@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hiu"]={"hiupat":[20604],"hiubart":[180781,10760,646,9499],"hiuboti":[182411,11004],"hiubat":[205246,79,10214],"hiubard":[259198]};

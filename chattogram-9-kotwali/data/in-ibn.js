@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ibn"]={"ibnuloyara":[83960]};

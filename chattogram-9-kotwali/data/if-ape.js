@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ape"]={"apel":[278239,98166],"aper":[374094]};

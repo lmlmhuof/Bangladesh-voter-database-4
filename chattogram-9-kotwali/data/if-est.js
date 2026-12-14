@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:est"]={"estefaj":[10164,2,3317,187510],"estefajur":[40680,1,1,5894,1,2644,223064,5508,2716,1959,11156],"estafajur":[46741],"estafijur":[59462,161196],"estofijur":[96381],"estofa":[155442,10487],"estekijur":[253620],"estak":[285040],"estemodadur":[291743],"estofijer":[316649],"estodijur":[317616],"estafajul":[413100]};

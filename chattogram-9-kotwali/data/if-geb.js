@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:geb"]={"geboriyel":[88053],"geboriyan":[144738],"gebiroyel":[195690]};

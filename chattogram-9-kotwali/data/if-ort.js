@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ort"]={"orthodorsi":[36275],"orth":[108786,3088,5419],"ortholal":[111875,90486]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tem"]={"temiy":[31751,3235,16066,711,41432,2034,80524]};

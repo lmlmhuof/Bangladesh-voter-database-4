@@ -1,0 +1,1 @@
+window.__yidx=window.__yidx||{};window.__yidx["\u09e7\u09ef\u09e7\u09e7"]=[13040,87476,215910,24884,29087];

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kiy"]={"kiyang":[1171,93015,152429,10139,143568],"kiyatul":[248967],"kiya":[301299,18454]};

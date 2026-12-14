@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ems"]={"emsorif":[294],"emsohidul":[30155],"emsakil":[67018],"emsohana":[87738],"emsokot":[291952]};

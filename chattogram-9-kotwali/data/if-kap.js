@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kap"]={"kaptan":[84163,136203],"kapur":[87295,132,1228,72,985,108,103,334],"kapadiya":[110908],"kapul":[378777]};

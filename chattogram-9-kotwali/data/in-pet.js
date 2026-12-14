@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pet"]={"petrosiya":[9143,88873],"petrik":[93982,87272,2,1762,8307,13980],"petesiya":[146287],"petresiya":[147248,57714],"petra":[180003],"petrisiya":[194446],"petrolina":[201687]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tir"]={"tiriyak":[6809],"tirth":[85899,26719,31682,21193,25302,363,1,144,20711,120,1088,48402,17371,17590],"tirthobasi":[149112],"tirki":[202432],"tirorthobala":[282761]};

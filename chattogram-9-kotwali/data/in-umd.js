@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:umd"]={"umda":[199744,3]};

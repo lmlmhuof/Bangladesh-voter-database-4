@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ada"]={"adal":[130670],"adalot":[198432,170937,27678]};

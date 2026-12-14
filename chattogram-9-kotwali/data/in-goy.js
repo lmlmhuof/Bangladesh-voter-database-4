@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:goy"]={"goy":[77293,131919,1,804,1,1563,151692],"goyona":[387760]};

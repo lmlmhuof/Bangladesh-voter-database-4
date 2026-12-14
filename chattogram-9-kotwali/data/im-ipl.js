@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ipl"]={"iplot":[48348],"iplat":[296789]};

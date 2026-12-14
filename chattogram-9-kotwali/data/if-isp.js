@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isp"]={"ispahani":[36845,340,848,551,2,4,8763,2560,35381]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:and"]={"andul":[121446],"andes":[144601],"andriya":[195961],"andriyas":[206263],"andriy":[210564],"andu":[222524,83878,37941]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sif"]={"siforojan":[13521,226424],"sifu":[16432,168215,36891,36,191953],"sifunesa":[48757],"sifamilat":[49894],"sifat":[84795,246,8051,123481,17,23,85673],"sifali":[86853],"sifor":[87076],"sifaya":[234267],"sifiya":[243014],"sifula":[355188]};

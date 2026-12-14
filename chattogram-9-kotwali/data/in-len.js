@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:len"]={"lenin":[617,30022,31920,20002,104309,59937],"lenard":[28647,127436],"leni":[182489],"lenoson":[191314],"lenosu":[306656]};

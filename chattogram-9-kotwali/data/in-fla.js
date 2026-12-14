@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fla"]={"flaoyar":[220943,82481],"flat":[350149]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nus"]={"nusorot":[43693,187661],"nusur":[77218],"nusor":[226987],"nusorat":[240235],"nusumiya":[260473],"nusu":[355677,21007],"nusofot":[404780]};

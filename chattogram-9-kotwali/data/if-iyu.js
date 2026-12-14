@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iyu"]={"iyusuf":[3838],"iyusub":[57753,209424,38],"iyusup":[252926],"iyunus":[268139]};

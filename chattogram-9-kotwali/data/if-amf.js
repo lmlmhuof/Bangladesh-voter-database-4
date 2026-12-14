@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:amf"]={"amfokorul":[316660,855]};

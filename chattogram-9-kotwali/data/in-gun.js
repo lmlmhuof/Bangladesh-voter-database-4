@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gun"]={"guna":[17420],"gunjon":[18621,62934,662,46113,25061,30301],"gunosalobes":[98395,7,2237,2,1],"gunosal":[98397],"gunosalobej":[100208,1],"guni":[108767],"gunodhor":[139618,65657,77285],"gunogun":[142984,7004,69117],"gunu":[191178],"guno":[195598],"gunendr":[209252]};
