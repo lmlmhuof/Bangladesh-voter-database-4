@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:per"]={"peru":[66978,44,186989,71737],"perodosi":[170391,136609],"perodos":[240599]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gul"]={"gul":[33089],"gulojar":[278406],"gulop":[300069]};

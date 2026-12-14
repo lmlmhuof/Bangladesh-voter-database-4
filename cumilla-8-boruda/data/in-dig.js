@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dig"]={"digont":[33216,75303,264917]};

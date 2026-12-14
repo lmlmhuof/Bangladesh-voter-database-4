@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:esu"]={"esu":[23871,1,70829,43714,14600,128302]};

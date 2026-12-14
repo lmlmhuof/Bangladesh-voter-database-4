@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gng"]={"gngasoron":[79914,113185]};

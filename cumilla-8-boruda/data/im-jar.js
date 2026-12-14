@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jar"]={"jara":[2996],"jarul":[7270],"jaruner":[30381],"jaresa":[42907],"jarona":[70080],"jaru":[140649],"jaromin":[141633,45711],"jariya":[160830,218669],"jarina":[161141,203625],"jarifa":[213225]};

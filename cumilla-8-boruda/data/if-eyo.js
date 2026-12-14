@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eyo"]={"eyokub":[81529,149194,140565]};

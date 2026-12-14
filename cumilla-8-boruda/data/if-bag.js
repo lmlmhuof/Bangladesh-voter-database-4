@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bag"]={"bagobot":[199766,162898]};

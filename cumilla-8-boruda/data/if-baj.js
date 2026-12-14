@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:baj"]={"bajet":[83542],"baj":[203019],"baji":[209495]};

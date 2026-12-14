@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:upa"]={"upanond":[20785,616,644]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:emo"]={"emorana":[11270],"emojader":[194558],"emodul":[214086],"emodad":[312121,860]};

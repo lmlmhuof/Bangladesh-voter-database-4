@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:net"]={"netoyaj":[21996]};

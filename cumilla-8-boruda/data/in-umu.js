@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:umu"]={"umul":[144360,811,42625,19947,99902]};

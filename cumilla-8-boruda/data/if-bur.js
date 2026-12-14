@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bur"]={"burojut":[90089,19649],"burohan":[95335,280159],"burojot":[156275,198800]};

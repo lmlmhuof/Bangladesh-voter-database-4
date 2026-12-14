@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sog"]={"sogir":[1246,29789,90258,90078,6997]};

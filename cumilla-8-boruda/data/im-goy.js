@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:goy"]={"goyaram":[33362],"goya":[33687,94010,30183],"goyasundori":[356239,11]};

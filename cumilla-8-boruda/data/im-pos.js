@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pos"]={"posak":[20518],"posp":[49420],"posa":[144578],"posoni":[184230],"posporani":[302394]};

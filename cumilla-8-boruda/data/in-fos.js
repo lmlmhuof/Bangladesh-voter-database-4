@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fos"]={"fosiul":[56983,121251,91814],"fosiur":[101824],"fosihul":[227319],"fosina":[287247]};

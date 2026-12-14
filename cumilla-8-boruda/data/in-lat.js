@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lat"]={"latu":[84385,84655],"lat":[351570,544]};

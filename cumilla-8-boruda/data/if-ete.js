@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ete"]={"etesam":[62688,38953,1,207],"etehok":[68717],"etesan":[115485]};

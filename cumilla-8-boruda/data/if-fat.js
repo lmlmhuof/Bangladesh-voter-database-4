@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fat"]={"fate":[71147,305832],"fatema":[151940,36115,22037],"fateh":[177037]};

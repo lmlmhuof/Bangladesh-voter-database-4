@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nof"]={"nofel":[10298,96877,57555],"nofija":[58940,46600],"nofiya":[68628]};

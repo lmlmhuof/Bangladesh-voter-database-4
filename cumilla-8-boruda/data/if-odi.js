@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:odi"]={"odidul":[11755],"odiyet":[35784]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kaf"]={"kafiya":[1249,17,39412],"kafeya":[35569],"kafon":[218594],"kaforunesa":[243920]};

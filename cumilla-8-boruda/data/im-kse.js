@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kse"]={"ksent":[49213,194350],"kseholota":[195082],"ksentobala":[315648,173],"ksentabala":[315655]};

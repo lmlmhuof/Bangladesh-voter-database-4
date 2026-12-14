@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nod"]={"nodabasi":[95473,23444,102545,93207,26],"nodasi":[236352],"nodiya":[292585]};

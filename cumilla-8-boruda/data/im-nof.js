@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nof"]={"nofojan":[1916,69729,139286],"nofija":[3902,277743],"nofuja":[20480],"nofiya":[69148,96,87,82204],"nofoneyara":[198162]};

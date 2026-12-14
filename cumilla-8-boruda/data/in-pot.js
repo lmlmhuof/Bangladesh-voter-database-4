@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pot"]={"pothik":[26109,234435],"potaki":[49028],"poton":[51593],"potu":[68225],"potit":[95538],"potik":[221925]};

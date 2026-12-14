@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sup"]={"supiyan":[9260,59282,124637,1043,87699]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ebi"]={"ebi":[60064,120535,160133],"ebiem":[189515,159987],"ebiememoran":[193505]};

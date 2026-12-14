@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ars"]={"arsaj":[93668,160991],"arsab":[100496],"arsini":[251303],"arsbob":[377827],"arsbab":[378908]};

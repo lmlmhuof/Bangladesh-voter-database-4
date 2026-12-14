@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:doy"]={"doyomonti":[78177,17],"doya":[80959,95316,139450,7,40620],"doyani":[98425],"doyal":[314627]};

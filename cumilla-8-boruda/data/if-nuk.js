@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nuk"]={"nukul":[45940,22215,8351,72673,24,19954,2,76664,5346,3884,125057],"nukulerosbor":[127277],"nukol":[209200],"nukulesbor":[254457,3]};

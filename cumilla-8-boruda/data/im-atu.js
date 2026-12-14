@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:atu"]={"aturenesa":[12892,263],"ature":[39408],"aturi":[87016],"aturun":[98937],"aturer":[358492]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:day"]={"dayuni":[271160],"dayunir":[277958],"dayjoner":[321245]};

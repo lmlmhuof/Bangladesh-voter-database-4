@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aug"]={"augal":[109683,75,83255,1092],"augon":[140210],"augan":[140492,59443]};

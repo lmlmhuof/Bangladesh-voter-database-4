@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ltf"]={"ltfur":[344],"ltfe":[57581,111540,128383,67047]};

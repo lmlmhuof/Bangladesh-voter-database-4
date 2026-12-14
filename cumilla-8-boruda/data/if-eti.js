@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eti"]={"etim":[10047,1,76660,67855],"etiem":[186875,268]};

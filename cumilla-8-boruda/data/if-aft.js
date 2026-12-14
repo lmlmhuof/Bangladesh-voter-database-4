@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aft"]={"aftab":[255967],"aftor":[318287]};

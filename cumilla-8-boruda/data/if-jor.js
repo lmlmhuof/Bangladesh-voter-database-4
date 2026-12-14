@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jor"]={"joru":[4559,58453],"jorif":[74327],"jorul":[78646,36520,170408,2512],"jortindr":[156998],"jor":[199841,44560,52158],"joromot":[323102]};
