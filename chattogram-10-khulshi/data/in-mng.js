@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mng"]={"mngsuila":[28692],"mngkjau":[29008],"mngsanu":[58406,2640],"mngolano":[59471],"mng":[60429,705,45524,11135,20599,176810,157032,375,331],"mngkjoha":[81934],"mngnu":[84430],"mngthin":[125914],"mngsau":[139193],"mngnusing":[140389],"mngola":[174086],"mnguthen":[237838],"mngoli":[291702],"mngpuri":[297762]};

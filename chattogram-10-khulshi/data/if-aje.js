@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aje"]={"ajejur":[12993],"ajed":[90558],"ajehar":[131677],"ajen":[163275],"ajej":[250322,968],"ajem":[325873,162356]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ste"]={"stenoli":[101973,20642,5648]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pim"]={"pima":[409861,41449]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isk"]={"iskrisndar":[77356,67384,52542,173298,69073,24181,8592,4497],"iskrisndor":[162380,37954,153995]};

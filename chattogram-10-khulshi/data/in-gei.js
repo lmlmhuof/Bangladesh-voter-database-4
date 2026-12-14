@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gei"]={"gein":[108012,3517]};

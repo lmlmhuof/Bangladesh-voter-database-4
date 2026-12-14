@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ogr"]={"ogrodip":[239650],"ogrojit":[348061]};

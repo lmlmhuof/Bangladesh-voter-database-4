@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tam"]={"tamij":[12486,64279,72328],"tamim":[105826,3497,357516],"tamir":[210012,257501],"tamojidul":[294423,4696],"tamojid":[365920,873],"tamijur":[401680],"tamojir":[423765]};

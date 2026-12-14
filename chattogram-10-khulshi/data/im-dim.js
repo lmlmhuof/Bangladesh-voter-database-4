@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dim"]={"dimon":[111120],"dimiyar":[339698]};

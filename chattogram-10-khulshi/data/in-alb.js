@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alb"]={"alberuni":[19712,416880]};

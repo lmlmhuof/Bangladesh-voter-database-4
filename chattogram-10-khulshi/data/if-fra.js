@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fra"]={"fransis":[62232,25092,384,131,57964,5298,228770],"franosis":[103873,271,1,238233]};

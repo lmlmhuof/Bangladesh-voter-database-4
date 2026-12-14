@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dag"]={"dagor":[137506],"dagon":[436032,4975]};

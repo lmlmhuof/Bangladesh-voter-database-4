@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dir"]={"dirsilba":[149024],"dirarul":[198807,160311],"dirali":[213927],"diroruba":[480268]};

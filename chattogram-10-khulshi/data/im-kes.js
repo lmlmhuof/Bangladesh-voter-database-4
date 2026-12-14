@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kes"]={"kesuya":[6984],"kesoyan":[107308],"kesolam":[174912,231166],"kesori":[184350,121310],"kes":[254615,90837],"keseda":[331603],"kesotara":[343076],"kesoki":[373677],"kesomot":[451797]};

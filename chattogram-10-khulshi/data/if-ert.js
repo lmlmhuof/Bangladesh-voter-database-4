@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ert"]={"ertoja":[366939,165]};

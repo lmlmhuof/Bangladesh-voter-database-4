@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kra"]={"kranjeri":[13087],"kraja":[60057],"krangka":[61046],"krama":[61134],"krarng":[80760],"kra":[145607],"krajei":[402666]};

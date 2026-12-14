@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kop"]={"kopijan":[5251],"kopurulun":[9023],"kopirul":[43581],"kopiya":[60610,73644,76007,262595],"kopurer":[65070],"kopurur":[120165,154886],"kopiron":[127869,82384],"kopika":[134578],"kopur":[158415],"kopuli":[160694],"kopuruler":[165068,31664,269774],"kopojan":[231429],"kop":[308941],"kopurun":[485862]};

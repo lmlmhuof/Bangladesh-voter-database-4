@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fij"]={"fija":[3570,40,50130,92030,52022,47788,20714]};

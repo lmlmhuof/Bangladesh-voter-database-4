@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kim"]={"kimon":[98327,67493,153841],"kim":[237120,5972],"kimun":[317386],"kiming":[450957]};

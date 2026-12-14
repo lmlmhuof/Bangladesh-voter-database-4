@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fik"]={"fikar":[11257,108298,102332,250598],"fikor":[35151],"fikir":[74821,4351]};

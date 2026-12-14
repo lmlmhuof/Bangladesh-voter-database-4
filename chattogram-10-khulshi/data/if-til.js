@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:til"]={"tilok":[84414,141813,50866,33934,1745,29676,121875],"tila":[109928],"tilukodar":[142701],"til":[238905]};

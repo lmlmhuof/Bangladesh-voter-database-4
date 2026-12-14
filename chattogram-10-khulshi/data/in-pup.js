@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pup"]={"pupta":[65324]};

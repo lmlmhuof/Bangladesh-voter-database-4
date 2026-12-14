@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hog"]={"hogen":[94955],"hogendor":[151437],"hogend":[192771],"hogendr":[251416,32812,3811,1,3,3,3799,133182],"hogond":[308911],"hogasim":[347581],"hogok":[361161]};

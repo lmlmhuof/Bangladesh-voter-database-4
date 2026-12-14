@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dbo"]={"dboboki":[20848],"dboha":[58174,192737,9913],"dborik":[66739],"dboya":[99867],"dboyjibah":[117468],"dbohabin":[123729],"dbopayon":[179909],"dbop":[254176],"dbos":[376364,1594,4134],"dbohira":[379435],"dboni":[451290],"dboyamim":[491819]};

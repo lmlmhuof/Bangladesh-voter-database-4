@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sas"]={"sasosul":[55274,84272,30139,39184,91012],"sasosun":[145809],"sasu":[202615,37626],"sasboti":[206730],"sasota":[213850],"sasi":[216614,157325,77442],"sasin":[298236],"sasta":[320758],"sasud":[336026],"sasbot":[383965],"sasosunahar":[392659],"sasing":[421844],"sasad":[442681],"sasima":[459500]};

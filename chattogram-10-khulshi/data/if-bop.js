@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bop"]={"bopari":[95362,85014,293477],"bopal":[291412]};

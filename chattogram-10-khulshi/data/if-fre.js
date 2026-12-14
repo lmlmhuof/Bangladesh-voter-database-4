@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fre"]={"fred":[44542,192650,22190],"fremomoy":[113659]};

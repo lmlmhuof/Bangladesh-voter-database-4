@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:moe"]={"moebayodulah":[4664],"moehosanul":[84779],"moenayet":[100034],"moenamul":[156650],"moerosad":[180590,1907,164820,106584],"moemodadul":[203421],"moerofanul":[369364]};

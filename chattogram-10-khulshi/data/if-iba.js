@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iba"]={"ibarar":[13374],"ibar":[18703],"ibad":[112305,122986,81723,10242,71554],"ibadot":[136842,335461,2320],"ibadat":[391967]};

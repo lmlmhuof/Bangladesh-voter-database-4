@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nao"]={"naori":[89021],"naoyar":[142304,1],"naoyaur":[229857]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tem"]={"tempajer":[62764],"temafotab":[138071],"temit":[249637],"temiy":[250007]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lob"]={"lob":[124051,177680],"loba":[410823,72990]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:est"]={"estefosar":[58952],"estafaj":[137438],"estefajur":[239712],"estafa":[269439],"estefajul":[401456],"estemodad":[417522],"estekar":[423442]};

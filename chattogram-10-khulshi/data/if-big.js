@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:big"]={"bigel":[58438,111,5854],"bigol":[247064]};

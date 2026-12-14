@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isi"]={"isim":[15397],"isimal":[152118],"isi":[193142],"isitoyak":[271723]};

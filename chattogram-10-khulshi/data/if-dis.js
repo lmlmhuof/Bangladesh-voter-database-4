@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dis"]={"disuja":[58387,2782,40377,65579],"disiloba":[58411,107813,30963,113536,9795],"dis":[72741],"disilobar":[141862],"disilba":[149024,40002],"disaoyala":[241809],"dist":[254827],"disu":[258097,11]};

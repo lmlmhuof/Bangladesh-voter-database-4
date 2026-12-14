@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pik"]={"piki":[85608],"piku":[200577],"pikiron":[472295]};

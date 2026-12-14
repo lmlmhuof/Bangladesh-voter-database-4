@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pus"]={"puspanond":[42777],"puspendu":[60791],"pusp":[118172,9034,4919],"puspol":[129035,172257,5709],"puspopod":[134709],"pusonath":[312560,50],"puspa":[313019],"puskor":[373843]};
