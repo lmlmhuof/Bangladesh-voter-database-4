@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uso"]={"usorat":[112956,209480],"usonarani":[160231],"usol":[195544,14073,137159],"usona":[203651,59161],"usolam":[348514]};

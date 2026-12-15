@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sis"]={"sisu":[22343],"sisuton":[60620,24475,300325,29797],"sisundoni":[90743],"sisundori":[90746],"sisiya":[115606],"sisundor":[125014],"sisudini":[244351],"sisir":[285038,7564,28449],"sisobjan":[296684],"sisi":[442264,8]};

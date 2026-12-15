@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dib"]={"dibosi":[6149,376546],"dibokojan":[16467],"diba":[157875,50972,160,49209],"dibola":[211490],"dibika":[292713,28480],"dibide":[322239],"dibja":[357258],"dibojan":[357549,14770,30542],"dibi":[488767]};

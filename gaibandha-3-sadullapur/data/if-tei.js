@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tei"]={"teimudin":[57364],"teiloks":[225654]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ine"]={"ine":[111671],"ineka":[221640,61,422,699,2,6]};

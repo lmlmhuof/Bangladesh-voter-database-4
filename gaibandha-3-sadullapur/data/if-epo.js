@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:epo"]={"eposi":[64748],"epotab":[138637]};

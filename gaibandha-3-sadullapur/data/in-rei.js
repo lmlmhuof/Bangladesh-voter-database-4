@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rei"]={"reijin":[4709,317766],"rein":[275833,61876],"reinosan":[348011]};

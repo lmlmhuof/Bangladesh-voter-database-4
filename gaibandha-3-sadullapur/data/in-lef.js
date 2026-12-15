@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lef"]={"lefa":[158020,278788]};

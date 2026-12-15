@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oja"]={"ojali":[1273,240086,63735],"ojala":[1372],"oja":[2308],"ojana":[92586],"ojanta":[120381],"ojabi":[283263],"ojafa":[488338]};

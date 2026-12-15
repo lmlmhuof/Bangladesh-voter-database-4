@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ori"]={"orijan":[1297],"orima":[9006,103303],"oriron":[44427],"orin":[98045],"orironesa":[180623],"orila":[203488],"orirun":[281352],"oriful":[331700],"oritul":[375648],"orimon":[419152]};

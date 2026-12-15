@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:agu"]={"agutos":[70578],"agur":[115615,127859,39469,152639],"agu":[441457]};

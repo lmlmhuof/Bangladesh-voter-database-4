@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dof"]={"dofiron":[225600],"dofir":[317257,46529,31847,5008,17452,39669]};

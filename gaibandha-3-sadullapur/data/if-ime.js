@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ime"]={"imet":[81002,132812],"imej":[102310,190560]};

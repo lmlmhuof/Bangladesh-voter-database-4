@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iro"]={"irofan":[41260,35386,199995,1,1,53512,26333,262,619,21268],"irosadujaman":[112629],"iromanul":[200661],"ironjon":[326352],"irosad":[447478],"ironarayon":[487970]};

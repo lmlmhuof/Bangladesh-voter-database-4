@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:meg"]={"megolal":[3609,331241],"mega":[30142,106687,75339,97334,1,35817],"megaram":[212582],"megendr":[409026]};

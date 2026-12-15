@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tek"]={"teku":[13231],"teka":[107443,117347,183,72259,16891,60077,119],"tekendr":[271629],"teken":[321564,31153,1,1],"tekendronath":[321581]};

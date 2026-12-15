@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tri"]={"trinath":[36647],"trigun":[280656],"trimes":[380899],"tripod":[451981]};

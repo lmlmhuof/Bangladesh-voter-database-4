@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tiy"]={"tiyob":[21671,148952,11554],"tiyaram":[253693],"tiyas":[352901,2,39410,2,21278],"tiyar":[397170],"tiyaj":[476383]};

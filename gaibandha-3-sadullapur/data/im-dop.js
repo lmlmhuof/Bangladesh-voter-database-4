@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dop"]={"dopironesa":[381550],"dopi":[428765,32710,518,4,1,1],"dopiran":[430267,30712,2]};

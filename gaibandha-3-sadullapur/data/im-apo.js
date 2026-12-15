@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apo"]={"aporani":[229524],"apojan":[249548,152380,15,57793],"aporna":[253845],"aposana":[301215],"apon":[330619,75436],"apola":[340908],"aposi":[361451,165],"aporuha":[371005],"aporuja":[461275],"aposon":[472744]};

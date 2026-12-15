@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ora"]={"orayodul":[19000],"ora":[125523],"oraj":[152577,130908]};

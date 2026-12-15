@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:daf"]={"daforin":[178380],"dafor":[194195],"dafat":[223051],"dafir":[395814],"dafadar":[487375]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:utp"]={"utpol":[6300,286,28190,36736,347132,76246]};

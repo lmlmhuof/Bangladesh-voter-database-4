@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ni"]={"ni":[292948,27467]};

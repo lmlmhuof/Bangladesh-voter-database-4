@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gat"]={"gatani":[67665],"gati":[331104],"gatemon":[449384]};

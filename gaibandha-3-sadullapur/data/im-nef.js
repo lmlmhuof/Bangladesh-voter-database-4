@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nef"]={"nefi":[217974],"nefa":[291870,25805,70895],"nefajan":[308499],"nefaron":[346113,76487],"nefasi":[384120]};

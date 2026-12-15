@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pij"]={"pijor":[102095,850],"pijara":[183933],"pijari":[318138]};

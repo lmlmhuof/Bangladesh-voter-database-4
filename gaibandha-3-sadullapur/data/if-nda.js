@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nda"]={"ndasokaru":[82431,383118],"ndajam":[90247],"ndasokar":[117590,19189,24138,241994],"ndasokor":[160897],"ndakomot":[166501],"ndasar":[332639],"ndame":[443913],"ndamokar":[450696],"ndas":[494158],"ndal":[500578]};

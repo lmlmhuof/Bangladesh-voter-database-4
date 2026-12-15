@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rul"]={"rulu":[84640,96557,3505],"rul":[102621],"rulhol":[143992],"rula":[295522],"rulohul":[415531,1835],"ruli":[488624]};

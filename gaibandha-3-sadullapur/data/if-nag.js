@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nag"]={"nagesbor":[150998],"nagir":[242753],"nagor":[310592],"nagina":[442325]};

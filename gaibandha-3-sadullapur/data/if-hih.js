@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hih"]={"hihari":[381207,69599]};

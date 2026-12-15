@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lik"]={"likon":[137167,152831],"liki":[147881,166621],"likojan":[452876]};

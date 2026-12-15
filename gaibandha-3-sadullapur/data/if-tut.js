@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tut"]={"tutul":[38398,65771,1199,84782,69424],"tuta":[506097]};
