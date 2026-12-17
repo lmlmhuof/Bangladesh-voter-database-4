@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bid"]={"bidhubala":[67],"bidujt":[7768,18693,334521],"bidina":[41668],"bidjadebi":[50788],"bidhi":[51062,25758,20454,317492],"bidja":[51361,55414],"bidu":[140980],"bidana":[244007,36313,29165],"bidi":[293857],"bidarun":[305661],"bidan":[309345],"bid":[331194],"bidut":[360983,1],"bidesi":[415215]};

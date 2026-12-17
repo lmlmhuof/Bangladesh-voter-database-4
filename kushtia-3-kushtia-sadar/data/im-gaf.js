@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gaf"]={"gafela":[8819,383862,551,412,41688],"gafofar":[51438]};

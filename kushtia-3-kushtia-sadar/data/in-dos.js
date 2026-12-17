@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dos"]={"dostogir":[30592,11725,345517],"dostomohomod":[42671],"dosoroth":[58095,61854],"dost":[62154,172314,126675],"dosorot":[106155,79490,227168],"doson":[416215],"dosor":[418385]};

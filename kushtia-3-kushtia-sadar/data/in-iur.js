@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iur"]={"iurid":[107092],"iuri":[129007],"iurop":[144023]};

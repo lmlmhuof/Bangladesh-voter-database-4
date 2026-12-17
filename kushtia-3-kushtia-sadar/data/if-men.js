@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:men"]={"menu":[68180],"mena":[99972,756],"menaj":[139925],"menayar":[170106],"menabor":[216332],"menot":[359972],"menabobor":[383759],"menojan":[405637],"meni":[407431],"menolja":[436854]};

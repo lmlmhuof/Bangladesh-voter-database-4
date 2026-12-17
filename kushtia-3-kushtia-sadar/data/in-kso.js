@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kso"]={"ksonika":[61307],"ksoma":[246683,76687]};

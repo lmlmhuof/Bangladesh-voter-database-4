@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mpr"]={"mprodol":[96629,163410,97314]};

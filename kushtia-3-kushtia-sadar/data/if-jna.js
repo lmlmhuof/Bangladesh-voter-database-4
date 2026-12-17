@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jna"]={"jnanendr":[6502,56356,41626,79,61783],"jnanedr":[26768],"jnanen":[93063],"jnani":[195194],"jnan":[201945,146853,83]};

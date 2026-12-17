@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:blu"]={"blu":[12514,65325,32660,28916,114136]};

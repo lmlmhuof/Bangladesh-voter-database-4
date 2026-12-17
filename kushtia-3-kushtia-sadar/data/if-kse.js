@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kse"]={"ksetu":[147583],"ksetronath":[282293],"ksed":[315580,20,10],"ksepu":[367738,3821]};

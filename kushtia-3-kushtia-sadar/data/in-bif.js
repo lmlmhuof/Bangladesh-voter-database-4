@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bif"]={"biful":[116867,184298],"bifat":[186095]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:edo"]={"edobar":[360847,61881]};

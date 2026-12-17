@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ors"]={"orsipal":[94919],"orsen":[300275]};

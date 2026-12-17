@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:buk"]={"bukoman":[223446],"bukul":[277014],"buko":[286292],"bukobil":[386214],"bukaul":[435428,4,1319,1,3,358,1,1,174]};

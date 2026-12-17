@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gas"]={"gasiya":[3807],"gas":[8070,244455],"gasiron":[187684,14,1,48,65006,105392],"gasina":[224160],"gasosi":[253328,29665],"gasi":[282985],"gaso":[423349],"gasis":[427516]};

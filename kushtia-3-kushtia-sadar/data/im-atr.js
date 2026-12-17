@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:atr"]={"atrafun":[60777,1996]};

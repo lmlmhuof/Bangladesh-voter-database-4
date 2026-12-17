@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bui"]={"buisbor":[313828,113713],"buisor":[339696,5469],"bui":[393313]};

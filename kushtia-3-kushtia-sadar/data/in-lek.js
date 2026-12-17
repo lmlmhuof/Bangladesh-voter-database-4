@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lek"]={"leka":[23203,2750,57322],"lekon":[33597],"lekobar":[46434,211111,53764,370],"lekoman":[94150],"lekojan":[163902,159278],"lekoni":[317536]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ejo"]={"ejoharul":[235,15174],"ejomodi":[18785,91514],"ejomal":[54042,5,259],"ejomot":[79247,166481,149876,7,1,129],"ejotubobar":[146627],"ejo":[249297,30225,17732,60,107,84263],"ejot":[258661],"ejom":[291336],"ejojatulah":[305157],"ejobobar":[323720],"ejobar":[324569],"ejobot":[395619],"ejon":[414493,18890,4,10]};

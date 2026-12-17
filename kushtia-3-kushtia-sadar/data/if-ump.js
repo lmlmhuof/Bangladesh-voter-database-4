@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ump"]={"umprot":[107483],"umprat":[403445]};

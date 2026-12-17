@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dmi"]={"dmip":[3808],"dmipti":[15573,232972,148176],"dmipu":[16086,4964],"dmipali":[60211,120512,35700,29930]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fol"]={"foliya":[799,17721,489,192,793],"folesa":[35892],"folojan":[52714,101277,171706,46872],"folojal":[145730],"folon":[152287],"folija":[154790],"folas":[207924],"folomoti":[257701,176545],"foleton":[263113],"foli":[293967,17236],"folehar":[307516],"fole":[308888],"folejan":[368262],"folojuri":[371972]};

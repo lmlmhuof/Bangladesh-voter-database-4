@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:osa"]={"osama":[59190,3769,82032,3090,7252,219588],"osant":[94092]};

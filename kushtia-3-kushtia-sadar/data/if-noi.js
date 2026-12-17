@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:noi"]={"noim":[121590,542],"noimodin":[131344,63019,127729,63006,3719],"noij":[155105],"noimudin":[329486]};

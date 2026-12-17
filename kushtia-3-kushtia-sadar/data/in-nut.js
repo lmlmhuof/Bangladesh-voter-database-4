@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nut"]={"nutofun":[38507],"nutofa":[133468],"nutub":[248193],"nutu":[277272],"nutfor":[307720],"nuthu":[390580]};

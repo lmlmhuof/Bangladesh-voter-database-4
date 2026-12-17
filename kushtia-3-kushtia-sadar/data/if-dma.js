@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dma"]={"dmaran":[418075,1015]};

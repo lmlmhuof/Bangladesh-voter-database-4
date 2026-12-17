@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:los"]={"losopiya":[22724],"losiron":[32699],"losi":[32706],"losomi":[99668],"lostor":[281876,29655,1,1,495,920,171,16],"lostar":[324230],"losomina":[410470,1],"losifun":[420445]};

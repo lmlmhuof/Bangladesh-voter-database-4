@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dos"]={"dosomi":[881],"dosi":[254593,22696,73100],"dosoda":[397537]};

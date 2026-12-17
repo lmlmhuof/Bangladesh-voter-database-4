@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ise"]={"isem":[17856,63,8869,11,3393,9,342,1,6452,11952,1935,327,2561,104009,630,63772,107760,15],"isemkudorotielahi":[49328],"isemakas":[134997],"isemsaleh":[392940]};

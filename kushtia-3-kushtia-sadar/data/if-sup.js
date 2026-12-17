@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sup"]={"supen":[117550,234402],"suprodip":[153802,1833,1089],"supa":[244945],"supi":[318168]};

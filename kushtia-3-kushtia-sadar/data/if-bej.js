@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bej"]={"bejarot":[41033,1,1],"bejen":[96629],"beju":[99958],"bejut":[236083],"bejon":[250063,84880],"bejobasi":[281077,36633],"bejal":[281345,35159],"bejaul":[291331],"bejam":[337320],"bejale":[370788],"bejoyan":[371958],"bejot":[413435]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:toi"]={"toijodin":[84300,293386],"toimur":[158384,10576]};
